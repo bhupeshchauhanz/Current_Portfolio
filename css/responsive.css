@@ -88,7 +88,6 @@
     .hero-btns { justify-content: center; }
 
     /* Grids */
-    .skills-card-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
     .process-grid { grid-template-columns: 1fr; gap: 24px; }
     .certificates-grid { grid-template-columns: 1fr !important; }
 
@@ -122,6 +121,11 @@
     .custom-cursor,
     .custom-cursor-follower,
     .cursor-glow { display: none !important; }
+}
+
+/* ─── Tablet (< 900px) ─── */
+@media screen and (max-width: 900px) {
+    .skills-card-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
 }
 
 /* ─── Mobile (< 768px) ─── */

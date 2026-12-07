@@ -622,10 +622,12 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: var(--space-lg);
+    align-items: stretch;
 }
 
 .skill-card {
-    padding: var(--space-xl) var(--space-lg);
+    height: 100%;
+    padding: 28px 24px;
     border-radius: 20px;
     border: 1px solid var(--color-border);
     background: var(--color-bg);
@@ -633,7 +635,7 @@
     text-align: left;
     display: flex;
     flex-direction: column;
-    gap: 12px;
+    gap: 16px;
 }
 
 .skill-card:hover {
