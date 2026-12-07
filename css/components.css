@@ -620,7 +620,7 @@
 
 .skills-card-grid {
     display: grid;
-    grid-template-columns: repeat(4, 1fr);
+    grid-template-columns: repeat(3, 1fr);
     gap: var(--space-lg);
 }
 
@@ -630,7 +630,10 @@
     border: 1px solid var(--color-border);
     background: var(--color-bg);
     transition: var(--card-transition);
-    text-align: center;
+    text-align: left;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
 }
 
 .skill-card:hover {
@@ -639,16 +642,22 @@
     box-shadow: var(--card-hover-shadow);
 }
 
+.skill-card-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
 .skill-icon-badge {
-    width: 56px;
-    height: 56px;
-    border-radius: 16px;
+    width: 48px;
+    height: 48px;
+    flex-shrink: 0;
+    border-radius: 14px;
     background: var(--color-hover);
     display: flex;
     align-items: center;
     justify-content: center;
-    margin: 0 auto 16px;
-    font-size: 1.5rem;
+    font-size: 1.35rem;
     color: var(--color-accent);
     transition: background 0.3s ease, color 0.3s ease, transform 0.3s ease;
 }
@@ -656,11 +665,35 @@
 .skill-card:hover .skill-icon-badge {
     background: var(--color-accent);
     color: white;
-    transform: scale(1.1);
+    transform: scale(1.08);
 }
 
-.skill-card h3 { font-size: 1.1rem; margin-bottom: 8px; }
-.skill-card p { font-size: 0.88rem; color: var(--color-text-secondary); line-height: 1.5; }
+.skill-card h3 { font-size: 1.12rem; margin-bottom: 2px; }
+.skill-card-subtitle { font-size: 0.82rem; color: var(--color-text-secondary); line-height: 1.4; }
+
+.skill-tags {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-top: 4px;
+}
+
+.skill-tag {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 11px;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    font-weight: 500;
+    background: var(--color-hover);
+    color: var(--color-text);
+    border: 1px solid var(--color-border);
+    transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.skill-card:hover .skill-tag {
+    border-color: rgba(59, 130, 246, 0.25);
+}
 
 
 /* ═══════════════════════════════════════

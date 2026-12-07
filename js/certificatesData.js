@@ -6,6 +6,22 @@
 const CertificatesData = [
     // ── 2026 ──
     {
+        title: "Entrepreneurship",
+        provider: "NPTEL · IIT Madras",
+        date: "Jul–Oct 2026",
+        image: "assets/certificates/NPTEL_Entrepreneurship.png",
+        tags: ["NPTEL", "Elite", "84%"],
+        category: "NPTEL"
+    },
+    {
+        title: "Industry Training Program in Data Science & Gen AI",
+        provider: "Be Practical Tech Solutions · Sharda University",
+        date: "2026",
+        image: "assets/certificates/Be_Practical_Data_Science_GenAI_Training.png",
+        tags: ["Data Science", "Gen AI"],
+        category: "AI"
+    },
+    {
         title: "ServiceNow Certified Application Developer (CAD)",
         provider: "ServiceNow",
         date: "2026",
@@ -22,6 +38,22 @@ const CertificatesData = [
         category: "Course"
     },
     // ── 2025 ──
+    {
+        title: "Project Management: Planning, Execution, Evaluation and Control",
+        provider: "NPTEL",
+        date: "Jul–Sep 2025",
+        image: "assets/certificates/NPTEL_Project_Management.png",
+        tags: ["NPTEL", "Management", "55%"],
+        category: "NPTEL"
+    },
+    {
+        title: "Ethics in Engineering Practice",
+        provider: "NPTEL",
+        date: "Feb–Apr 2025",
+        image: "assets/certificates/NPTEL_Ethics_in_Engineering_Practice.png",
+        tags: ["NPTEL", "Elite", "65%"],
+        category: "NPTEL"
+    },
     {
         title: "Google Cloud Arcade Facilitator 2025",
         provider: "Google Cloud",
