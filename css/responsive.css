@@ -88,7 +88,7 @@
     .hero-btns { justify-content: center; }
 
     /* Grids */
-    .process-grid { grid-template-columns: 1fr; gap: 24px; }
+    .process-grid { grid-template-columns: repeat(2, 1fr); gap: 16px; }
     .certificates-grid { grid-template-columns: 1fr !important; }
 
     /* Stats */
@@ -141,6 +141,7 @@
     }
 
     .hero-title { font-size: clamp(2.5rem, 12vw, 4rem); }
+    .process-grid { grid-template-columns: 1fr; }
     .skills-card-grid { grid-template-columns: 1fr; }
     .project-card { padding: 0; }
 
